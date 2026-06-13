@@ -23,4 +23,15 @@ dist-ssr
 *.sln
 *.sw?
 
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+
 CLAUDE.md
+.claude
